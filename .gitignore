@@ -1,0 +1,28 @@
+# Dépendances Node
+node_modules/
+
+# Build frontend
+dist/
+
+# Build Rust / Tauri
+src-tauri/target/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Variables d'environnement
+.env
+.env.*
+
+# Éditeurs / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Métadonnées MinMark si un coffre de test est ouvert dans le dépôt
+.minmark/
